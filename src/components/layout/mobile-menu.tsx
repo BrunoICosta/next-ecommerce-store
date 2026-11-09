@@ -31,7 +31,7 @@ export function MobileMenu() {
       <button
         type="button"
         onClick={() => setOpen((value) => !value)}
-        className="inline-flex size-10 items-center justify-center rounded-full hover:bg-muted"
+        className="inline-flex size-10 items-center justify-center rounded-[10px] hover:bg-muted"
         aria-expanded={open}
         aria-controls="mobile-menu"
         aria-label={open ? t.header.closeMenu : t.header.openMenu}

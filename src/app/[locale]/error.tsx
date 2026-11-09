@@ -21,10 +21,8 @@ export default function ErrorPage({
 
   return (
     <main className="mx-auto flex max-w-xl flex-col items-center px-4 py-24 text-center">
-      <p className="text-sm font-semibold tracking-widest text-accent uppercase">
-        {t.error.eyebrow}
-      </p>
-      <h1 className="mt-3 text-3xl font-bold tracking-tight">{t.error.title}</h1>
+      <p className="text-sm font-medium text-muted-foreground">{t.error.eyebrow}</p>
+      <h1 className="mt-3 text-3xl font-medium tracking-tight">{t.error.title}</h1>
       <p className="mt-4 text-muted-foreground">{t.error.text}</p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
         <Button onClick={reset}>

@@ -64,7 +64,9 @@ export function CartLineItem({ line, compact = false, onNavigate }: CartLineItem
               </p>
             )}
           </div>
-          <p className="shrink-0 font-semibold">{formatPrice(line.lineTotal, locale)}</p>
+          <p className="shrink-0 font-semibold tabular-nums">
+            {formatPrice(line.lineTotal, locale)}
+          </p>
         </div>
         <div className="mt-auto flex items-center justify-between pt-3">
           <QuantityStepper
@@ -77,7 +79,7 @@ export function CartLineItem({ line, compact = false, onNavigate }: CartLineItem
           <button
             type="button"
             onClick={() => removeItem(line.key)}
-            className="inline-flex items-center gap-1.5 rounded-full px-2 py-1 text-sm text-muted-foreground hover:bg-muted hover:text-danger"
+            className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-sm text-muted-foreground hover:bg-muted hover:text-danger"
             aria-label={t.cart.removeAria(product.name, variant)}
           >
             <Trash2 className="size-4" aria-hidden />

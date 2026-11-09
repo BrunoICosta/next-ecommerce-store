@@ -42,7 +42,7 @@ export function CouponForm({ coupon }: { coupon: Coupon | null }) {
         <button
           type="button"
           onClick={removeCoupon}
-          className="inline-flex size-8 items-center justify-center rounded-full hover:bg-muted"
+          className="inline-flex size-8 items-center justify-center rounded-lg hover:bg-muted"
           aria-label={t.remove(coupon.code)}
         >
           <X className="size-4" aria-hidden />

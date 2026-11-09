@@ -15,8 +15,8 @@ export function Price({ price, compareAtPrice, size = "sm", className, locale }:
   const t = getDictionary(locale).product;
   const onSale = compareAtPrice !== undefined && compareAtPrice > price;
   return (
-    <p className={cn("flex flex-wrap items-baseline gap-x-2", className)}>
-      <span className={cn("font-semibold", size === "lg" ? "text-3xl" : "text-base")}>
+    <p className={cn("flex flex-wrap items-baseline gap-x-2 tabular-nums", className)}>
+      <span className={cn("font-medium", size === "lg" ? "text-3xl" : "text-base")}>
         <span className="sr-only">{onSale ? t.salePriceLabel : t.priceLabel}</span>
         {formatPrice(price, locale)}
       </span>

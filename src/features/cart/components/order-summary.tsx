@@ -34,12 +34,12 @@ export function OrderSummary({ totals, paymentDiscount = 0, children, title }: O
   return (
     <section
       aria-labelledby="resumo-pedido"
-      className="space-y-5 rounded-3xl border border-border bg-card p-6"
+      className="space-y-5 rounded-[20px] border border-border bg-card p-6"
     >
       <h2 id="resumo-pedido" className="text-lg font-semibold">
         {title ?? t.title}
       </h2>
-      <dl className="space-y-3 text-sm">
+      <dl className="space-y-3 text-sm tabular-nums">
         <Row label={t.subtotal(totals.itemCount)} value={money(totals.subtotal)} />
         {totals.discount > 0 && (
           <Row label={t.coupon} value={`− ${money(totals.discount)}`} tone="success" />
@@ -60,7 +60,7 @@ export function OrderSummary({ totals, paymentDiscount = 0, children, title }: O
         )}
         <div className="flex items-center justify-between gap-4 border-t border-border pt-4 text-base">
           <dt className="font-semibold">{t.total}</dt>
-          <dd className="text-xl font-bold">{money(total)}</dd>
+          <dd className="text-xl font-semibold">{money(total)}</dd>
         </div>
       </dl>
       {children}

@@ -15,11 +15,7 @@ export function FeaturedCategories({ locale }: { locale: Locale }) {
 
   return (
     <section aria-labelledby="categorias" className="mx-auto max-w-7xl px-4 sm:px-6">
-      <SectionHeading
-        id="categorias"
-        eyebrow={t.home.categoriesEyebrow}
-        title={t.home.categoriesTitle}
-      />
+      <SectionHeading id="categorias" title={t.home.categoriesTitle} />
       <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
         {getCategories(locale).map((category) => {
           const [cover] = getProductsByCategory(category.slug, locale);
@@ -27,16 +23,16 @@ export function FeaturedCategories({ locale }: { locale: Locale }) {
             <li key={category.slug}>
               <Link
                 href={routes.category(category.slug)}
-                className="group block overflow-hidden rounded-2xl border border-border bg-card transition hover:-translate-y-0.5 hover:shadow-lg"
+                className="group block overflow-hidden rounded-2xl border border-border bg-card transition-colors hover:border-foreground/30"
               >
                 <ProductArt
                   category={category.slug}
                   color={cover?.colors[1] ?? "preto"}
                   label=""
-                  className="aspect-square w-full transition duration-500 group-hover:scale-105"
+                  className="aspect-square w-full"
                 />
                 <span className="block px-4 py-3">
-                  <span className="block font-semibold">{category.name}</span>
+                  <span className="block font-medium">{category.name}</span>
                   <span className="text-sm text-muted-foreground">
                     {t.common.products(counts[category.slug])}
                   </span>

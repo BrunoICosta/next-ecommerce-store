@@ -27,7 +27,7 @@ export function CheckoutSummary({ lines, totals, paymentDiscount }: CheckoutSumm
                 label=""
                 className="aspect-[4/5] w-full"
               />
-              <span className="absolute -top-0 -right-0 flex size-5 items-center justify-center rounded-bl-lg bg-foreground text-[11px] font-bold text-background">
+              <span className="absolute -top-0 -right-0 flex size-5 items-center justify-center rounded-bl-lg bg-foreground font-mono text-xs font-medium text-background tabular-nums">
                 {line.quantity}
               </span>
             </span>
@@ -38,7 +38,7 @@ export function CheckoutSummary({ lines, totals, paymentDiscount }: CheckoutSumm
                 {line.size !== "U" && ` · ${sizeLabel(line.size, locale)}`}
               </span>
             </span>
-            <span className="font-medium">{formatPrice(line.lineTotal, locale)}</span>
+            <span className="font-medium tabular-nums">{formatPrice(line.lineTotal, locale)}</span>
           </li>
         ))}
       </ul>

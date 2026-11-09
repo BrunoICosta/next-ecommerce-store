@@ -76,7 +76,7 @@ export function PaymentStep({ amountFor, onMethodChange, onBack, onSubmit }: Pay
             <label
               key={id}
               className={cn(
-                "flex cursor-pointer items-center gap-3 rounded-2xl border p-4 text-sm transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent sm:flex-col sm:items-start",
+                "flex cursor-pointer items-center gap-3 rounded-2xl border p-4 text-sm transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent sm:flex-col sm:items-start",
                 method === id
                   ? "border-foreground bg-muted/60"
                   : "border-border hover:border-muted-foreground",
@@ -104,7 +104,7 @@ export function PaymentStep({ amountFor, onMethodChange, onBack, onSubmit }: Pay
             error={errors.cardNumber?.message}
             adornment={
               brand !== "unknown" && (
-                <span className="text-xs font-bold text-muted-foreground uppercase">
+                <span className="text-xs font-medium text-muted-foreground uppercase">
                   {BRAND_LABEL[brand]}
                 </span>
               )

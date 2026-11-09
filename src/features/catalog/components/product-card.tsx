@@ -41,7 +41,7 @@ export function ProductCard({
           category={product.category}
           color={coverColor}
           label={t.inColor(product.name, getColor(coverColor, locale).name)}
-          className="aspect-[4/5] w-full transition duration-500 group-hover:scale-[1.03]"
+          className="aspect-[4/5] w-full"
         />
         <div className="absolute top-3 left-3 flex flex-col items-start gap-1.5">
           {discount > 0 && <Badge tone="accent">-{discount}%</Badge>}
@@ -76,7 +76,7 @@ export function ProductCard({
               return (
                 <li
                   key={colorId}
-                  className="size-3.5 rounded-full border border-background ring-1 ring-border"
+                  className="size-3.5 rounded-full border border-background swatch-weave ring-1 ring-border"
                   style={{ backgroundColor: color.hex }}
                   title={color.name}
                 >

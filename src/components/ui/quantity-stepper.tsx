@@ -25,7 +25,7 @@ export function QuantityStepper({
   const { t } = useI18n();
   const groupLabel = label ?? t.product.quantity;
   const buttonClass = cn(
-    "inline-flex items-center justify-center rounded-full transition hover:bg-muted disabled:cursor-not-allowed disabled:opacity-40",
+    "inline-flex items-center justify-center rounded-lg transition-colors hover:bg-muted disabled:cursor-not-allowed disabled:opacity-40",
     size === "sm" ? "size-8" : "size-10",
   );
 
@@ -34,7 +34,7 @@ export function QuantityStepper({
       role="group"
       aria-label={groupLabel}
       className={cn(
-        "inline-flex items-center rounded-full border border-border bg-card",
+        "inline-flex items-center rounded-[10px] border border-border bg-card",
         size === "sm" ? "p-0.5" : "p-1",
       )}
     >

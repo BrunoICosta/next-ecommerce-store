@@ -89,7 +89,7 @@ export default async function ProductPage({ params }: PageProps<"/[locale]/produ
 
       {related.length > 0 && (
         <section aria-labelledby="relacionados" className="mt-20">
-          <h2 id="relacionados" className="text-2xl font-bold tracking-tight">
+          <h2 id="relacionados" className="text-2xl font-medium tracking-tight">
             {t.product.related}
           </h2>
           <ProductGrid products={related} locale={locale} className="mt-8" />

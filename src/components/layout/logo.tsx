@@ -11,7 +11,7 @@ export function Logo() {
   return (
     <Link
       href={routes.home}
-      className="group inline-flex items-center gap-2 rounded-md text-xl font-bold tracking-tight"
+      className="group inline-flex items-center gap-2 rounded-md text-xl font-semibold tracking-tight"
       aria-label={t.header.homeLink}
     >
       <svg viewBox="0 0 32 32" className="size-8" aria-hidden>

@@ -32,7 +32,7 @@ export function WishlistView() {
 
   if (products.length === 0) {
     return (
-      <div className="flex flex-col items-center rounded-3xl border border-dashed border-border px-6 py-20 text-center">
+      <div className="flex flex-col items-center rounded-[20px] border border-dashed border-border px-6 py-20 text-center">
         <span className="flex size-16 items-center justify-center rounded-full bg-muted">
           <Heart className="size-7 text-muted-foreground" aria-hidden />
         </span>

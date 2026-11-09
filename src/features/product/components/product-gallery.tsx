@@ -33,7 +33,7 @@ export function ProductGallery({ name, category, color }: ProductGalleryProps) {
               aria-label={t.viewImage(index + 1, VIEWS.length, t.views[view])}
               aria-current={active === view}
               className={cn(
-                "block w-20 overflow-hidden rounded-xl border-2 transition",
+                "block w-20 overflow-hidden rounded-xl border-2 transition-colors",
                 active === view ? "border-foreground" : "border-transparent hover:border-border",
               )}
             >
@@ -48,7 +48,7 @@ export function ProductGallery({ name, category, color }: ProductGalleryProps) {
           </li>
         ))}
       </ul>
-      <div className="flex-1 overflow-hidden rounded-3xl bg-muted">
+      <div className="flex-1 overflow-hidden rounded-[20px] bg-muted">
         <ProductArt
           key={`${color}-${active}`}
           category={category}

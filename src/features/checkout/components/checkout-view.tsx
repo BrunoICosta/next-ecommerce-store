@@ -28,8 +28,8 @@ function CheckoutSkeleton() {
       className="grid animate-pulse grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[minmax(0,1fr)_400px]"
       aria-hidden
     >
-      <div className="h-96 rounded-3xl bg-muted" />
-      <div className="h-80 rounded-3xl bg-muted" />
+      <div className="h-96 rounded-[20px] bg-muted" />
+      <div className="h-80 rounded-[20px] bg-muted" />
     </div>
   );
 }
@@ -95,7 +95,7 @@ export function CheckoutView() {
 
   if (lines.length === 0) {
     return (
-      <div className="flex flex-col items-center rounded-3xl border border-dashed border-border px-6 py-20 text-center">
+      <div className="flex flex-col items-center rounded-[20px] border border-dashed border-border px-6 py-20 text-center">
         <ShoppingBag className="size-10 text-muted-foreground" aria-hidden />
         <h2 className="mt-4 text-xl font-semibold">{t.checkout.emptyTitle}</h2>
         <p className="mt-2 text-muted-foreground">{t.checkout.emptyText}</p>
@@ -113,7 +113,7 @@ export function CheckoutView() {
     >
       <div className="space-y-8">
         <CheckoutStepper current={currentStep} onSelect={goToStep} />
-        <div className="rounded-3xl border border-border bg-card p-5 sm:p-8">
+        <div className="rounded-[20px] border border-border bg-card p-5 sm:p-8">
           {currentStep === 1 && <CustomerStep defaultValues={customer} onSubmit={saveCustomer} />}
           {currentStep === 2 && (
             <AddressStep

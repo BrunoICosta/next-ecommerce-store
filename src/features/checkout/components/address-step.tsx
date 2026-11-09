@@ -218,7 +218,7 @@ export function AddressStep({
               <label
                 key={option.id}
                 className={cn(
-                  "flex cursor-pointer items-center gap-3 rounded-2xl border p-4 text-sm transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent",
+                  "flex cursor-pointer items-center gap-3 rounded-2xl border p-4 text-sm transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent",
                   shippingMethod === option.id
                     ? "border-foreground bg-muted/60"
                     : "border-border hover:border-muted-foreground",

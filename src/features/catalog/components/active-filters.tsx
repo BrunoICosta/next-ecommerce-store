@@ -78,7 +78,7 @@ export function ActiveFilters({ filters, onChange, onClear }: ActiveFiltersProps
             <button
               type="button"
               onClick={() => onChange(chip.remove)}
-              className="inline-flex items-center gap-1.5 rounded-full bg-muted py-1.5 pr-2.5 pl-3 text-xs font-medium hover:bg-border"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-muted py-1.5 pr-2 pl-3 text-xs font-medium hover:bg-border"
               aria-label={t.removeFilter(chip.label)}
             >
               {chip.label}
@@ -90,7 +90,7 @@ export function ActiveFilters({ filters, onChange, onClear }: ActiveFiltersProps
       <button
         type="button"
         onClick={onClear}
-        className="text-xs font-semibold text-accent underline-offset-4 hover:underline"
+        className="text-xs font-medium text-accent underline-offset-4 hover:underline"
       >
         {t.clearAll}
       </button>

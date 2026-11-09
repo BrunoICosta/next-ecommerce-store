@@ -32,7 +32,7 @@ export function SiteHeader() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="rounded-full px-3 py-2 text-muted-foreground transition hover:bg-muted hover:text-foreground"
+                  className="rounded-[10px] px-3 py-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
                 >
                   {link.label}
                 </Link>

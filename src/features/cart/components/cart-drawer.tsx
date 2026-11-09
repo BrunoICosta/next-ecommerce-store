@@ -30,7 +30,9 @@ export function CartDrawer() {
           <div className="space-y-3">
             <div className="flex items-center justify-between">
               <span className="text-muted-foreground">{t.subtotal}</span>
-              <span className="text-lg font-semibold">{formatPrice(totals.subtotal, locale)}</span>
+              <span className="text-lg font-semibold tabular-nums">
+                {formatPrice(totals.subtotal, locale)}
+              </span>
             </div>
             <p className="text-xs text-muted-foreground">{t.drawerHint}</p>
             <div className="grid grid-cols-2 gap-2">

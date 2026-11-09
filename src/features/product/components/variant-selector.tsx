@@ -37,7 +37,7 @@ export function ColorSelector({ colors, value, onChange }: ColorSelectorProps) {
               <span
                 aria-hidden
                 className={cn(
-                  "block size-10 rounded-full border border-border ring-offset-2 ring-offset-background transition peer-focus-visible:ring-2 peer-focus-visible:ring-accent",
+                  "block size-10 rounded-full border border-border swatch-weave ring-offset-2 ring-offset-background transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-accent",
                   checked ? "ring-2 ring-foreground" : "hover:ring-2 hover:ring-border",
                 )}
                 style={{ backgroundColor: color.hex }}
@@ -86,7 +86,7 @@ export function SizeSelector({ sizes, value, onChange, error }: SizeSelectorProp
               />
               <span
                 className={cn(
-                  "flex h-11 min-w-12 items-center justify-center rounded-xl border px-3 text-sm font-semibold transition peer-focus-visible:ring-2 peer-focus-visible:ring-accent",
+                  "flex h-11 min-w-12 items-center justify-center rounded-xl border px-3 text-sm font-semibold transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-accent",
                   checked
                     ? "border-foreground bg-foreground text-background"
                     : "border-border hover:border-foreground",

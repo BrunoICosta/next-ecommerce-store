@@ -57,10 +57,10 @@ export function ProductDetails({ product }: ProductDetailsProps) {
 
       <div className="flex flex-col gap-6">
         <div>
-          <p className="text-sm font-semibold tracking-widest text-accent uppercase">
+          <p className="text-sm font-medium text-muted-foreground">
             {getCategory(product.category, locale).name}
           </p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight text-balance sm:text-4xl">
+          <h1 className="mt-2 text-3xl font-medium tracking-tight text-balance sm:text-4xl">
             {product.name}
           </h1>
           <p className="mt-2 text-muted-foreground">{product.tagline}</p>

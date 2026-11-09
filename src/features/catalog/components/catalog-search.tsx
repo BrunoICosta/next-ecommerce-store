@@ -45,7 +45,7 @@ export function CatalogSearch({ value, onChange, delay = 300 }: CatalogSearchPro
         onChange={(event) => setDraft(event.target.value)}
         placeholder={t.catalog.searchPlaceholder}
         autoComplete="off"
-        className="h-10 w-full rounded-full border border-border bg-card pr-9 pl-9 text-sm placeholder:text-muted-foreground focus:border-accent focus:outline-none [&::-webkit-search-cancel-button]:hidden"
+        className="h-10 w-full rounded-[10px] border border-border bg-card pr-9 pl-9 text-sm placeholder:text-muted-foreground focus:border-accent focus:outline-none [&::-webkit-search-cancel-button]:hidden"
       />
       {draft && (
         <button
@@ -54,7 +54,7 @@ export function CatalogSearch({ value, onChange, delay = 300 }: CatalogSearchPro
             setDraft("");
             onChange("");
           }}
-          className="absolute top-1/2 right-2 inline-flex size-7 -translate-y-1/2 items-center justify-center rounded-full hover:bg-muted"
+          className="absolute top-1/2 right-2 inline-flex size-7 -translate-y-1/2 items-center justify-center rounded-md hover:bg-muted"
           aria-label={t.catalog.clearSearch}
         >
           <X className="size-4" aria-hidden />

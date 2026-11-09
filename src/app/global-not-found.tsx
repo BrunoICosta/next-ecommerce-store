@@ -24,14 +24,12 @@ export default function GlobalNotFound() {
           const t = getDictionary(locale);
           return (
             <section key={locale} lang={locale} className="max-w-lg text-center">
-              <p className="text-sm font-semibold tracking-widest text-accent uppercase">
-                {t.notFound.eyebrow}
-              </p>
-              <h1 className="mt-3 text-3xl font-bold tracking-tight">{t.notFound.title}</h1>
+              <p className="text-sm font-medium text-muted-foreground">{t.notFound.eyebrow}</p>
+              <h1 className="mt-3 text-3xl font-medium tracking-tight">{t.notFound.title}</h1>
               <a
                 href={`${BASE_PATH}/${locale}/`}
                 hrefLang={locale}
-                className="mt-6 inline-flex h-11 items-center rounded-full bg-accent px-5 text-sm font-semibold text-accent-foreground hover:bg-accent-hover"
+                className="mt-6 inline-flex h-11 items-center rounded-[10px] bg-accent px-5 text-sm font-medium text-accent-foreground hover:bg-accent-hover"
               >
                 {t.notFound.backHome}
               </a>

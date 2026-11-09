@@ -32,11 +32,11 @@ export function CheckoutStepper({ current, onSelect }: CheckoutStepperProps) {
                 disabled={!done}
                 onClick={() => onSelect(step)}
                 aria-current={active ? "step" : undefined}
-                className="flex items-center gap-2 rounded-full text-sm font-semibold disabled:cursor-default"
+                className="flex items-center gap-2 rounded-[10px] text-sm font-medium disabled:cursor-default"
               >
                 <span
                   className={cn(
-                    "flex size-8 shrink-0 items-center justify-center rounded-full border-2 text-sm transition",
+                    "flex size-8 shrink-0 items-center justify-center rounded-full border-2 text-sm transition-colors",
                     done && "border-accent bg-accent text-accent-foreground",
                     active && "border-foreground bg-foreground text-background",
                     !done && !active && "border-border text-muted-foreground",

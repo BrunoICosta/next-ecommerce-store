@@ -29,7 +29,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <section aria-labelledby="mais-vendidos" className="mx-auto w-full max-w-7xl px-4 sm:px-6">
         <SectionHeading
           id="mais-vendidos"
-          eyebrow={t.home.bestSellersEyebrow}
           title={t.home.bestSellersTitle}
           action={{ href: routes.products("ordem=mais-vendidos"), label: t.home.seeAll }}
         />
@@ -39,7 +38,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <section aria-labelledby="novidades" className="mx-auto w-full max-w-7xl px-4 sm:px-6">
         <SectionHeading
           id="novidades"
-          eyebrow={t.home.newEyebrow}
           title={t.home.newTitle}
           action={{ href: routes.products("ordem=novidades"), label: t.home.seeNew }}
         />

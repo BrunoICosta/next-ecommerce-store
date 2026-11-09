@@ -36,7 +36,7 @@ export function WishlistButton({
         aria-pressed={active}
         aria-label={label}
         className={cn(
-          "inline-flex h-13 min-w-13 items-center justify-center gap-2 rounded-full border px-3.5 text-sm font-semibold transition sm:px-5",
+          "inline-flex h-13 min-w-13 items-center justify-center gap-2 rounded-[10px] border px-3.5 text-sm font-medium transition-colors sm:px-5",
           active ? "border-accent text-accent" : "border-border hover:border-foreground",
           className,
         )}
@@ -55,7 +55,7 @@ export function WishlistButton({
       aria-label={label}
       title={active ? t.removeTitle : t.addTitle}
       className={cn(
-        "inline-flex size-9 items-center justify-center rounded-full bg-background/90 shadow-sm backdrop-blur transition hover:scale-110",
+        "inline-flex size-9 items-center justify-center rounded-full bg-background/90 shadow-sm backdrop-blur transition-colors hover:bg-background",
         active ? "text-accent" : "text-foreground",
         className,
       )}

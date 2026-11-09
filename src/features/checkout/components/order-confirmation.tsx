@@ -81,12 +81,12 @@ export function OrderConfirmation() {
   const t = dictionary.order;
 
   if (!hydrated) {
-    return <div className="h-96 animate-pulse rounded-3xl bg-muted" aria-hidden />;
+    return <div className="h-96 animate-pulse rounded-[20px] bg-muted" aria-hidden />;
   }
 
   if (!order) {
     return (
-      <div className="flex flex-col items-center rounded-3xl border border-dashed border-border px-6 py-20 text-center">
+      <div className="flex flex-col items-center rounded-[20px] border border-dashed border-border px-6 py-20 text-center">
         <PackageSearch className="size-10 text-muted-foreground" aria-hidden />
         <h1 className="mt-4 text-2xl font-semibold">{t.emptyTitle}</h1>
         <p className="mt-2 max-w-sm text-muted-foreground">{t.emptyText}</p>
@@ -106,14 +106,14 @@ export function OrderConfirmation() {
         <span className="flex size-16 items-center justify-center rounded-full bg-success/15">
           <CheckCircle2 className="size-9 text-success" aria-hidden />
         </span>
-        <h1 className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl">
+        <h1 className="mt-5 text-3xl font-medium tracking-tight sm:text-4xl">
           {order.payment.method === "card" ? t.confirmed : t.received}
         </h1>
         <p className="mt-3 max-w-lg text-muted-foreground">
           {t.thanks(firstName)}
           <strong>{order.customer.email}</strong>.
         </p>
-        <p className="mt-4 rounded-full bg-muted px-4 py-2 text-sm">
+        <p className="mt-4 rounded-[10px] bg-muted px-4 py-2 text-sm">
           {t.number} <strong className="font-mono">{order.id}</strong> ·{" "}
           {formatDate(order.createdAt, locale)}
         </p>
@@ -123,7 +123,7 @@ export function OrderConfirmation() {
         <div className="space-y-6">
           <section
             aria-labelledby="pagamento"
-            className="rounded-3xl border border-border bg-card p-6"
+            className="rounded-[20px] border border-border bg-card p-6"
           >
             <h2 id="pagamento" className="mb-4 text-lg font-semibold">
               {t.payment}
@@ -133,7 +133,7 @@ export function OrderConfirmation() {
 
           <section
             aria-labelledby="entrega"
-            className="rounded-3xl border border-border bg-card p-6"
+            className="rounded-[20px] border border-border bg-card p-6"
           >
             <h2 id="entrega" className="mb-4 text-lg font-semibold">
               {t.delivery}
@@ -156,7 +156,10 @@ export function OrderConfirmation() {
             </div>
           </section>
 
-          <section aria-labelledby="itens" className="rounded-3xl border border-border bg-card p-6">
+          <section
+            aria-labelledby="itens"
+            className="rounded-[20px] border border-border bg-card p-6"
+          >
             <h2 id="itens" className="mb-4 text-lg font-semibold">
               {t.items}
             </h2>

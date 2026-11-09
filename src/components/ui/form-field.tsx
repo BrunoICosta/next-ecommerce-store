@@ -3,7 +3,7 @@ import { useId, type ComponentProps, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 const controlClass =
-  "h-11 w-full rounded-xl border bg-card px-3.5 text-sm transition placeholder:text-muted-foreground/70 focus:border-accent focus:ring-2 focus:ring-accent/20 focus:outline-none disabled:opacity-60";
+  "h-11 w-full rounded-xl border bg-card px-3.5 text-sm transition-colors placeholder:text-muted-foreground/70 focus:border-accent focus:ring-2 focus:ring-accent/20 focus:outline-none disabled:opacity-60";
 
 interface FieldShellProps {
   id: string;

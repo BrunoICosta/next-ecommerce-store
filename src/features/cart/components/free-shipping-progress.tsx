@@ -15,7 +15,7 @@ export function FreeShippingProgress({ merchandiseTotal }: { merchandiseTotal: n
   return (
     <div className="rounded-2xl bg-muted p-4 text-sm">
       <p className="flex items-center gap-2">
-        <Truck className="size-4 shrink-0 text-accent" aria-hidden />
+        <Truck className="size-4 shrink-0 text-muted-foreground" aria-hidden />
         {missing > 0 ? (
           <span>
             {t.freeShippingMissing(missing)[0]}
@@ -23,7 +23,7 @@ export function FreeShippingProgress({ merchandiseTotal }: { merchandiseTotal: n
             {t.freeShippingMissing(missing)[2]}
           </span>
         ) : (
-          <span className="font-semibold text-success">{t.freeShippingReached}</span>
+          <span className="font-medium text-success">{t.freeShippingReached}</span>
         )}
       </p>
       <div
@@ -35,8 +35,8 @@ export function FreeShippingProgress({ merchandiseTotal }: { merchandiseTotal: n
         aria-valuenow={progress}
       >
         <div
-          className="h-full rounded-full bg-accent transition-[width] duration-500"
-          style={{ width: `${progress}%` }}
+          className="h-full w-full origin-left rounded-full bg-accent transition-transform duration-500"
+          style={{ transform: `scaleX(${progress / 100})` }}
         />
       </div>
     </div>

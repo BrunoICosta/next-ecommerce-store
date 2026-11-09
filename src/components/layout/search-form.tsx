@@ -40,7 +40,7 @@ export function SearchForm({ className, onSubmitted }: SearchFormProps) {
         type="search"
         placeholder={t.header.searchPlaceholder}
         autoComplete="off"
-        className="h-10 w-full rounded-full border border-border bg-card pr-4 pl-9 text-sm placeholder:text-muted-foreground focus:border-accent focus:outline-none"
+        className="h-10 w-full rounded-[10px] border border-border bg-card pr-4 pl-9 text-sm placeholder:text-muted-foreground focus:border-accent focus:outline-none"
       />
     </form>
   );

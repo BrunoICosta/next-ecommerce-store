@@ -25,7 +25,7 @@ function CartSkeleton() {
           <div key={index} className="h-36 rounded-2xl bg-muted" />
         ))}
       </div>
-      <div className="h-80 rounded-3xl bg-muted" />
+      <div className="h-80 rounded-[20px] bg-muted" />
     </div>
   );
 }
@@ -41,7 +41,7 @@ export function CartView() {
 
   if (lines.length === 0) {
     return (
-      <div className="flex flex-col items-center rounded-3xl border border-dashed border-border px-6 py-20 text-center">
+      <div className="flex flex-col items-center rounded-[20px] border border-dashed border-border px-6 py-20 text-center">
         <span className="flex size-16 items-center justify-center rounded-full bg-muted">
           <ShoppingBag className="size-7 text-muted-foreground" aria-hidden />
         </span>

@@ -32,7 +32,7 @@ export default async function ProductsPage({ params }: PageProps<"/[locale]/prod
   return (
     <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
       <header className="mb-8">
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{t.catalog.title}</h1>
+        <h1 className="text-3xl font-medium tracking-tight sm:text-4xl">{t.catalog.title}</h1>
         <p className="mt-2 text-muted-foreground">{t.catalog.subtitle}</p>
       </header>
       <h2 className="sr-only">{t.catalog.results}</h2>

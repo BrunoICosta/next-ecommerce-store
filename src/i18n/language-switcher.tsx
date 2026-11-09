@@ -57,7 +57,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
             aria-current={active ? "true" : undefined}
             onClick={(event) => handleClick(event, locale)}
             className={cn(
-              "inline-flex size-10 items-center justify-center rounded-full transition",
+              "inline-flex size-10 items-center justify-center rounded-[10px] transition-[opacity,filter]",
               active
                 ? "ring-2 ring-foreground ring-offset-2 ring-offset-background"
                 : "opacity-55 grayscale hover:opacity-100 hover:grayscale-0 focus-visible:opacity-100 focus-visible:grayscale-0",

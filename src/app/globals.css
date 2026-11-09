@@ -55,8 +55,11 @@
 }
 
 @theme {
-  --animate-slide-in: slide-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
-  --animate-fade-in: fade-in 200ms ease-out;
+  /* One curve for every transition; bare transition-* utilities pick these up. */
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-slide-in: slide-in 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-fade-in: fade-in 200ms cubic-bezier(0.22, 1, 0.36, 1);
 
   @keyframes slide-in {
     from {
@@ -95,6 +98,13 @@
   * {
     border-color: var(--border);
   }
+}
+
+/* Signature: color swatches read as woven cloth, a 1px warp and weft over the dye. */
+@utility swatch-weave {
+  background-image:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 0.16) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgb(0 0 0 / 0.1) 0 1px, transparent 1px 3px);
 }
 
 /*

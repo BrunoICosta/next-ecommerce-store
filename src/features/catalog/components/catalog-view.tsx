@@ -59,7 +59,7 @@ export function CatalogView() {
               <select
                 value={filters.sort}
                 onChange={(event) => updateFilters({ sort: event.target.value as SortOption })}
-                className="h-9 rounded-full border border-border bg-card px-3 text-sm font-medium"
+                className="h-9 rounded-[10px] border border-border bg-card px-3 text-sm font-medium"
               >
                 {SORT_OPTIONS.map((option) => (
                   <option key={option} value={option}>
@@ -86,7 +86,7 @@ export function CatalogView() {
             className={cn("mt-6 transition-opacity", isPending && "opacity-70")}
           />
         ) : (
-          <div className="mt-10 flex flex-col items-center rounded-3xl border border-dashed border-border px-6 py-16 text-center">
+          <div className="mt-10 flex flex-col items-center rounded-[20px] border border-dashed border-border px-6 py-16 text-center">
             <SearchX className="size-10 text-muted-foreground" aria-hidden />
             <h2 className="mt-4 text-lg font-semibold">{t.emptyTitle}</h2>
             <p className="mt-1 max-w-sm text-sm text-muted-foreground">{t.emptyText}</p>

@@ -52,7 +52,7 @@ export function Sheet({ open, onClose, title, side = "right", children, footer }
         if (event.target === event.currentTarget) onClose();
       }}
       className={cn(
-        "fixed inset-y-0 m-0 h-dvh max-h-none w-full max-w-md bg-background p-0 text-foreground shadow-2xl backdrop:bg-black/50 backdrop:backdrop-blur-[2px]",
+        "fixed inset-y-0 m-0 h-dvh max-h-none w-full max-w-md bg-background p-0 text-foreground shadow-lg backdrop:bg-black/50 backdrop:backdrop-blur-[2px]",
         side === "right" ? "right-0 left-auto animate-slide-in" : "right-auto left-0",
       )}
     >
@@ -65,7 +65,7 @@ export function Sheet({ open, onClose, title, side = "right", children, footer }
             <button
               type="button"
               onClick={onClose}
-              className="inline-flex size-9 items-center justify-center rounded-full hover:bg-muted"
+              className="inline-flex size-9 items-center justify-center rounded-[10px] transition-colors hover:bg-muted"
               aria-label={t.common.close}
             >
               <X className="size-5" aria-hidden />

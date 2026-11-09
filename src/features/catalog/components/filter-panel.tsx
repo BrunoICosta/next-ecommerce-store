@@ -102,7 +102,7 @@ export function FilterPanel({ filters, categoryCounts, onChange }: FilterPanelPr
                   )
                 }
                 className={cn(
-                  "rounded-full border px-3 py-1.5 text-xs font-medium transition",
+                  "rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors",
                   active
                     ? "border-foreground bg-foreground text-background"
                     : "border-border hover:border-foreground",
@@ -160,7 +160,7 @@ export function FilterPanel({ filters, categoryCounts, onChange }: FilterPanelPr
                   title={color.name}
                   onClick={() => onChange({ colors: toggleValue(filters.colors, color.id) })}
                   className={cn(
-                    "relative flex size-9 items-center justify-center rounded-full border border-border ring-offset-2 ring-offset-background transition",
+                    "relative flex size-9 items-center justify-center rounded-full border border-border swatch-weave ring-offset-2 ring-offset-background transition-colors",
                     active ? "ring-2 ring-foreground" : "hover:ring-2 hover:ring-border",
                   )}
                   style={{ backgroundColor: color.hex }}
@@ -195,7 +195,7 @@ export function FilterPanel({ filters, categoryCounts, onChange }: FilterPanelPr
                   }
                   onClick={() => onChange({ sizes: toggleValue(filters.sizes, size) })}
                   className={cn(
-                    "h-9 w-full rounded-lg border text-xs font-semibold transition",
+                    "h-9 w-full rounded-lg border text-xs font-semibold transition-colors",
                     active
                       ? "border-foreground bg-foreground text-background"
                       : "border-border hover:border-foreground",

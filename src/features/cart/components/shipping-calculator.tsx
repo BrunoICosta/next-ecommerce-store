@@ -80,7 +80,7 @@ export function ShippingCalculator({ merchandiseTotal }: ShippingCalculatorProps
               <li key={option.id}>
                 <label
                   className={cn(
-                    "flex cursor-pointer items-center gap-3 rounded-xl border p-3 text-sm transition",
+                    "flex cursor-pointer items-center gap-3 rounded-xl border p-3 text-sm transition-colors",
                     shippingMethod === option.id
                       ? "border-foreground bg-muted/60"
                       : "border-border hover:border-muted-foreground",
